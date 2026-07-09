@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0053/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 薑氏祕史明薑清著目録卷一卷二卷三卷四卷五
+  hash: sha256:59e01bfd56edd2db42540f3e74545d31b2be568bab09e73f611c514cc8a4c208
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0053_kf_000-h.1}
+metadata:
+  title: 薑氏秘史
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0053.xml
+hash: sha256:dd1cec5c5e7482139086cad3e71e55a5868e7c4d19ca906274b8815471a5a788

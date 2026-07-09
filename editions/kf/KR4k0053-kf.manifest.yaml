@@ -1,0 +1,93 @@
+canonical_identifier: bkk:krp/KR4k0053/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0053/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0053_000-kf.yaml, hash: 'sha256:9ebb3b2174485af708e8502d230353bca4bad74c8eb1c7655b9796b3fe7ea4fe'}
+  - {seq: 1, filename: KR4k0053_001-kf.yaml, hash: 'sha256:ec76bf24ef6af288c44aa49146dc45e4d2b1baa45018c758fee81ede79579585'}
+  - {seq: 2, filename: KR4k0053_002-kf.yaml, hash: 'sha256:4c461e73faed0e38aeb273ce4b487ab1c95587a7dbe50eb7038454a7682b1912'}
+  - {seq: 3, filename: KR4k0053_003-kf.yaml, hash: 'sha256:991b2d06bef72db7f4a73a96a4c43419fa027e99b5d6ac37d83d9812722dcb46'}
+  - {seq: 4, filename: KR4k0053_004-kf.yaml, hash: 'sha256:d23075ad9abbdd9811225df5b073250948ab4e5ca228e7d59571920ede133b2a'}
+  - {seq: 5, filename: KR4k0053_005-kf.yaml, hash: 'sha256:68fcab7c8b2e48ff8fca8ca59c14b2406e0bb021fd6a213546f4eab4bb63348c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0053_000-kf.markers.yaml, hash: 'sha256:340f06960d796889805fa3f3164196adb4429dc0b5da10236686009d33058208'}
+  - {seq: 1, role: markers, filename: assets/KR4k0053_001-kf.markers.yaml, hash: 'sha256:857f1ea9e009ac79a69b715ba436236c0ef0f95ac456c9b35703cc3a37d664fa'}
+  - {seq: 2, role: markers, filename: assets/KR4k0053_002-kf.markers.yaml, hash: 'sha256:4e111cce32e913c67ff2d9b7fcf8a031b8d2cf7ff375717e1ec5a7f5f67924b7'}
+  - {seq: 3, role: markers, filename: assets/KR4k0053_003-kf.markers.yaml, hash: 'sha256:e1f5e5322f91d10a5e7297c696641635a6bef9e618d326a52c2b8f2eba81e554'}
+  - {seq: 4, role: markers, filename: assets/KR4k0053_004-kf.markers.yaml, hash: 'sha256:be127cb972ee8fe9bffc49fe4c7547da64a7bd583c0beec8013758f4f40dddcf'}
+  - {seq: 5, role: markers, filename: assets/KR4k0053_005-kf.markers.yaml, hash: 'sha256:b5ef87fdae2e0532d213f57082f6972a07240c544ed1e75d5100bdb1a55b85c0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0053_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 20
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0053_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 14777
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0053_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 24843
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0053_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 7065
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0053_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 6120
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0053_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 4518
+  label: 卷五
+  type: section
+  level: 1
+metadata:
+  title: 薑氏秘史
+  identifiers:
+    krp: KR4k0053
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0053.xml
+  edition:
+    short: kf
+hash: sha256:2721bdf1454019aa1468755988a05921e2e9aaa629e392f450552d8ff1e55674
